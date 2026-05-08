@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Gallery</title>
+    <style>
+        body{
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(140deg, #eef3ff, #f7f9ff);
+            padding: 0;
+            margin: 0;
+            color: #4d6797;
+            background-color: #e0e1dd;
+        }
+        .navbar{
+            background-color: #4d6797;
+            color: white;
+            padding: 20px 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .class_name{
+            font-size: 22px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        nav ul{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+        }
+        .links:hover{
+            color: #0d1b2a;
+        }
+        .links{
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            padding: 8px 12px;
+            font-weight: bold;
+        }
+        h1{
+            margin-top: 30px;
+            text-align: center;
+        }
+        .main{
+            margin-top: 40px;
+            margin-left: 22.5%;
+            margin-right: 22.5%;
+            display: grid;
+            gap: 20px;
+            width: 55%;
+            grid-template-columns: 1fr 1fr;
+        }
+        .pic{
+            border: 5px solid #1f2c43;
+            background-color: #1f2c43;
+            color: whitesmoke;
+            font-style: bold;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        img{
+            width: 100%;
+            height: 200px;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="class_name">10 - Emerald</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="links">CLASS</a></li>
+                <li><a href="ATT.html" class="links">ATTENDANCE&nbspTRACKER</a></li>
+                <li><a href="GAL.html" class="links">GALLERY</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <h1>Gallery</h1>
+
+    <div class="main">
+        <div class="pic">
+            <img src="AJ.jpg">
+            <p><b>AJ Kalinga</b></p>
+            <p>Grade 10 volunteers drove to Manila to visit the elderly.</p>
+        </div>
+        <div class="pic">
+            <img src="BUWAN.jpg">
+            <p><b>Buwan ng Wika</b></p>
+            <p>O.B. Montessori celebrated Buwan Ng Wika.</p>
+        </div>
+        <div class="pic">
+            <img src="FOOD.jpg">
+            <p><b>Food Fair</b></p>
+            <p>The JHS Department sold their products.</p>
+        </div>
+        <div class="pic">
+            <img src="HAL.jpg">
+            <p><b>Halloween Show</b></p>
+            <p>The school celebrated Halloween with K-Pop Demon Hunters as the theme.</p>
+        </div>
+        <div class="pic">
+            <img src="PC.jpg">
+            <p><b>Peace Congress</b></p>
+            <p>The Grade 10 students presented their Peace Project Pitches.</p>
+        </div>
+        <div class="pic">
+            <img src="POET.jpg">
+            <p><b>Poetry Contest</b></p>
+            <p>The JHS Department showcased their public speaking skills.</p>
+        </div>
+        <div class="pic">
+            <img src="GH.jpg">
+            <p><b>Shangri-La Mall Show</b></p>
+            <p>Selected students from each campus performed at Shangri-La Plaza</p>
+        </div>
+        <div class="pic">
+            <img src="OUT.jpg">
+            <p><b>Sitio Burog Outreach</b></p>
+            <p>Grade 10 volunteers visited the OB Pagsasarili School in Tarlac.</p>
+        </div>
+        <div class="pic">
+            <img src="JCO.jpg">
+            <p><b>Joint Campout</b></p>
+            <p>The Grade 10 students together with the Grade 6 students had a Joint Camp Out at the Preziosa Farms.</p>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
